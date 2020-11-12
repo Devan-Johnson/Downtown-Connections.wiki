@@ -7,6 +7,6 @@
           <h3 style="color:red;">We bring stores to your doors.</h3>
              <p> Welcome to Downtown Connection Where you have a world wide inventory of products and services at affordable prices . Its is our goal to give you a candy shop experience with our many vendors and products any be able to earn rewards in the process .
             </p>
-            <img src="los-angeles-california-img" />
+            <img src="https://61broadwaynyc.com/assets/gallery/broadway61/gallery/_galleryFullImage/61BWay_DuskViewNorth_2014.jpg"/>
        </body>
 </html>
