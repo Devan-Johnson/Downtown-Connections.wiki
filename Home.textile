@@ -9,9 +9,9 @@
             </p>
             <img src="https://61broadwaynyc.com/assets/gallery/broadway61/gallery/_galleryFullImage/61BWay_DuskViewNorth_2014.jpg" width="1200" height="500"/>
              <h1> Services </h1>
-               <img src="http://cdn.fightforsmall.com/gmichaelsalon.com/2016/07/best-hair-salon-near-dl-lowry-west-86th-street-and-deweese-hair-design-in-indianapolis-g-michael-salon.jpg" width="500" Height="300"/>
-               <img src="http://www.itabc.ca/sites/default/files/AutomotiveMechanic2_0_0.jpg" width="500" height="300"/>
-               <img src="http://www.highaboveseattle.com/wp-content/uploads/2014/06/seattles-best-cannabis.jpg" width="500" Height="300"/>
+               <img src="http://cdn.fightforsmall.com/gmichaelsalon.com/2016/07/best-hair-salon-near-dl-lowry-west-86th-street-and-deweese-hair-design-in-indianapolis-g-michael-salon.jpg" width="400" Height="200"/>
+               <img src="http://www.itabc.ca/sites/default/files/AutomotiveMechanic2_0_0.jpg" width="400" height="200"/>
+               <img src="http://www.highaboveseattle.com/wp-content/uploads/2014/06/seattles-best-cannabis.jpg" width="400" Height="200"/>
            <ol>
              <Li> DTC Stylist </li> <li>SDUMO</li> <li> Marijuana Delivery Service </li> <li> Auto Mechanic Services </li> <li> Local Car Rental Service </li>
           </ol>
@@ -22,8 +22,7 @@
            <ol>
               <h1> Vendors</h1>
                  <li> Fly </li> <li> Kicks too Crazy </li> <li> Cose Dulchi Factory </li> <li> DTC Car Lot </li> <li> Arron Delivery Service </li>
-<form> <input type="submit"/>
-</form>    
+<form type="submit/>
        </body>
 
 </html>
