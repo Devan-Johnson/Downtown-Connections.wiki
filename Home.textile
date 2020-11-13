@@ -4,9 +4,17 @@
   </head>
       <Body>
           <H1>Welcome to Downtown Connections</h1>
-          <h3 style="color:red;">We bring stores to your doors.</h3>
-             <p> Welcome to Downtown Connection Where you have a world wide inventory of products and services at affordable prices . Its is our goal to give you a candy shop experience with our many vendors and products any be able to earn rewards in the process .
+             <h3> We bring stores to your doors. </h3>
+               <p> Welcome to Downtown Connection where you have a world wide inventory of products and services at affordable prices . Its is our goal to give you a candy shop experience with our many vendors and products any be able to earn rewards in the process .
             </p>
             <img src="https://61broadwaynyc.com/assets/gallery/broadway61/gallery/_galleryFullImage/61BWay_DuskViewNorth_2014.jpg" width="1000" height="500"/>
+             <h1> Services </h1>
+           <ol>
+             <Li> DTC Stylist </li> <li>SDUMO</li> <li> Marijuana Delivery Service </li> <li> Auto Mechanic Services </li> <li> Local Car Rental Service </li>
+          </ol>
+           <ol>
+               <h1> Products </H1>
+              <li> Auto parts </li> <li> Beauty supplies </li> <li> Appearance </li> <li> Accessories </li> <li> Tools / Equipment</li> <li> Technology </li>
+           </ol>             
        </body>
 </html>
